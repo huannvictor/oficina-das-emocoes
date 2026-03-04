@@ -1,4 +1,4 @@
-# Oficina das Emoções - Automação
+# CommercialFlow-Bot - Automação
 
 Este projeto automatiza a extração de dados de pedidos em PDF e a organização de arquivos por divulgador. Desenvolvido em colaboração estratégica com Inteligência Artificial, ele representa um marco na minha transição de carreira para a tecnologia. Mesmo atuando em um cargo não-tech (Assistente Comercial), utilizei o mindset de resolução de problemas para transformar horas de triagem manual em segundos de processamento automático, provando que a habilidade de guiar ferramentas de IA para gerar valor real ao negócio é um diferencial competitivo.
 
@@ -25,7 +25,7 @@ Para eliminar o trabalho manual, foi desenvolvida uma solução inteligente que 
 Esta estrutura separa o "cérebro" (código) dos "músculos" (dados) e da "memória" (logs).
 
 ```text
-oficina-das-emocoes/
+CommercialFlow-Bot/
 ├── data/                   # Gestão de arquivos
 │   ├── input/              # PDFs crus (produção) - [🔐 Privado]
 │   ├── output/             # Resultados gerados - [🔐 Privado]

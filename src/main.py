@@ -14,7 +14,7 @@ def main():
     # Garante que as pastas básicas existam
     garantir_pastas([PASTA_INPUT, PASTA_OUTPUT])
     
-    logger.info("--- Iniciando Processamento 'Oficina das Emoções' ---")
+    logger.info("--- Iniciando Processamento 'CommercialFlow-Bot' ---")
     
     # Verifica se há arquivos na entrada
     arquivos_input = [f for f in os.listdir(PASTA_INPUT) if f.lower().endswith('.pdf')]
