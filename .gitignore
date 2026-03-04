@@ -2,7 +2,17 @@ __pycache__/
 venv/
 .env
 logs/*.log
+
+# Dados de produção (Protegidos)
 data/input/*.pdf
 data/output/*
+
+# Permitir arquivos de exemplo para o portfólio
+!data/sample/
+!data/sample/*.pdf
+
+# Bloqueios genéricos
 *.xlsx
 *.pdf
+# Mas permitir o PDF de exemplo especificamente
+!data/sample/*.pdf

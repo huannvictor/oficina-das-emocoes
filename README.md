@@ -27,8 +27,9 @@ Esta estrutura separa o "cérebro" (código) dos "músculos" (dados) e da "memó
 ```text
 oficina-das-emocoes/
 ├── data/                   # Gestão de arquivos
-│   ├── input/              # PDFs crus recebidos para processamento
-│   └── output/             # Resultados (Excel e pastas organizadas)
+│   ├── input/              # PDFs crus (produção) - [Ignore]
+│   ├── output/             # Resultados gerados - [Ignore]
+│   └── sample/             # Arquivos fictícios para demonstração [Versionado]
 ├── src/                    # O Coração (Código-fonte)
 │   ├── __init__.py         # Torna a pasta um pacote Python
 │   ├── main.py             # Ponto de entrada (Orquestrador)
@@ -55,6 +56,16 @@ Siga este passo a passo para executar a automação:
    * O relatório Excel será gerado em `data/output/relatorio_quantidades.xlsx`.
    * Os arquivos organizados estarão em `data/output/revistas_cartazes/`.
    * O histórico detalhado da execução estará em `logs/`.
+
+---
+
+## 🧪 Demonstração (Quick Start)
+
+Para testar o programa sem usar dados reais, este repositório inclui uma pasta `data/sample/` com arquivos PDF fictícios:
+
+1. Copie os arquivos de `data/sample/` para `data/input/`.
+2. Execute o `run.bat`.
+3. Verifique os resultados processados na pasta `data/output/`.
 
 ---
 
