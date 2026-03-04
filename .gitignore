@@ -11,8 +11,5 @@ data/output/*
 !data/sample/
 !data/sample/*.pdf
 
-# Bloqueios genéricos
-*.xlsx
-*.pdf
 # Mas permitir o PDF de exemplo especificamente
 !data/sample/*.pdf

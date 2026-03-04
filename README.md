@@ -27,8 +27,8 @@ Esta estrutura separa o "cérebro" (código) dos "músculos" (dados) e da "memó
 ```text
 oficina-das-emocoes/
 ├── data/                   # Gestão de arquivos
-│   ├── input/              # PDFs crus (produção) - [Ignore]
-│   ├── output/             # Resultados gerados - [Ignore]
+│   ├── input/              # PDFs crus (produção) - [🔐 Privado]
+│   ├── output/             # Resultados gerados - [🔐 Privado]
 │   └── sample/             # Arquivos fictícios para demonstração [Versionado]
 ├── src/                    # O Coração (Código-fonte)
 │   ├── __init__.py         # Torna a pasta um pacote Python
