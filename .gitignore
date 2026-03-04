@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+.env
+logs/*.log
+data/input/*.pdf
+data/output/*
+*.xlsx
+*.pdf
